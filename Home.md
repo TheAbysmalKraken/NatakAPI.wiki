@@ -3,4 +3,4 @@ This project aims to provide a web API that handles the majority of game logic r
 
 ## Contents
 * Documentation
-* API Reference
+* [API Reference](https://github.com/TheAbysmalKraken/CatanAPI/wiki/API-Reference)
