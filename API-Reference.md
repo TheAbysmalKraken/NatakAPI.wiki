@@ -10,11 +10,11 @@
 ***
 
 ## Board
-* hexes - array of Hex
-* roads - array of Road
-* settlements - array of Building
-* cities - array of Building
-* ports - array of Port
+* **hexes** - array of Hex
+* **roads** - array of Road
+* **settlements** - array of Building
+* **cities** - array of Building
+* **ports** - array of Port
 
 ## Building
 ```json
@@ -26,9 +26,9 @@
   }
 }
 ```
-* playerColour - int
+* **playerColour** - int
   * Colour of player who owns the building
-* point - Point
+* **point** - Point
   * Coordinates of the building
 
 ## Player
@@ -46,6 +46,8 @@
   "y": 2
 }
 ```
+* **x** - int
+* **y** - int
 
 ## Port
 
@@ -60,12 +62,13 @@
 ```json
 {
   "playerCount": 3,
+  "seed": 0
 }
 ```
-* playerCount - int
+* **playerCount** - int
   * Sets the number of players in the game
   * Must be either 3 or 4
-* seed (optional) - nullable int
+* **seed** (optional) - nullable int
   * Sets the board layout seed
 
 ### Response
@@ -74,7 +77,7 @@
   "gameId": "1bb8991d-a358-4d9d-b806-a2a8b8301287"
 }
 ```
-* gameId - string
+* **gameId** - string
 
 ## Get Game
 
