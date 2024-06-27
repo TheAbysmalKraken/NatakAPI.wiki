@@ -160,6 +160,24 @@ Possible values:
   * Coordinates of the building
 
 ## Player
+```json
+{
+  "colour": 2,
+  "knightsPlayed": 0,
+  "visibleVictoryPoints": 2,
+  "totalResourceCards": 3,
+  "totalDevelopmentCards": 0,
+  "hasLargestArmy": false,
+  "hasLongestRoad": false,
+  "remainingSettlements": 3,
+  "remainingCities": 4,
+  "remainingRoads": 13,
+  "embargoedPlayerColours": [
+    1,
+    3
+  ]
+}
+```
 * **colour** - PlayerColour
 * **knightsPlayed** - integer
 * **visibleVictoryPoints** - integer
