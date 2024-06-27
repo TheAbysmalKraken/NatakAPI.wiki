@@ -1,11 +1,9 @@
-# API Reference
-
-## Base URL
+# Base URL
 `https://dev-opencatan-api.azurewebsites.net/api/catan/`
 
-## Authentication
+# Authentication
 
-## Errors
+# Errors
 ```json
 {
   "statusCode": 404
@@ -19,8 +17,10 @@
 
 ***
 
+# Enums
 ## PlayerColour
 Type: integer
+
 Possible values:
 * -1 (no colour/unowned)
 * 0
@@ -81,7 +81,63 @@ Possible values:
 * 13 - Build first road from a road building card
 * 14 - Build second road from a road building card
 
+***
+# Objects
 ## Board
+```json
+{
+  "hexes": [
+    {
+      "point": {
+        "x": 0,
+        "y": 2
+      },
+      "resource": 4,
+      "rollNumber": 12
+    }
+  ],
+  "roads": [
+    {
+      "playerColour": -1,
+      "firstPoint": {
+        "x": 0,
+        "y": 3
+      },
+      "secondPoint": {
+        "x": 0,
+        "y": 2
+      }
+    }
+  ],
+  "settlements": [
+    {
+      "playerColour": 1,
+      "point": {
+        "x": 2,
+        "y": 3
+      }
+    }
+  ],
+  "cities": [
+    {
+      "playerColour": 1,
+      "point": {
+        "x": 2,
+        "y": 3
+      }
+    }
+  ],
+  "ports": [
+    {
+      "point": {
+        "x": 2,
+        "y": 0
+      },
+      "type": 1
+    }
+  ]
+}
+```
 * **hexes** - array of Hex
 * **roads** - array of Road
 * **settlements** - array of Building
@@ -169,8 +225,9 @@ Possible values:
 
 ***
 
+# Endpoints
 ## Create Game
-### Body
+### Request Body
 ```json
 {
   "playerCount": 3,
@@ -183,7 +240,7 @@ Possible values:
 * **seed** (optional) - nullable integer
   * Sets the board layout seed
 
-### Response
+### Success Response
 ```json
 {
   "gameId": "1bb8991d-a358-4d9d-b806-a2a8b8301287"
