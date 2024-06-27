@@ -10,8 +10,26 @@
 ***
 
 ## Board
+* hexes - array of Hex
+* roads - array of Road
+* settlements - array of Building
+* cities - array of Building
+* ports - array of Port
 
 ## Building
+```json
+{
+  "playerColour": 2,
+  "point": {
+    "x": 4,
+    "y": 2
+  }
+}
+```
+* playerColour - int
+  * Colour of player who owns the building
+* point - Point
+  * Coordinates of the building
 
 ## Player
 
@@ -22,6 +40,12 @@
 ## Hex
 
 ## Point
+```json
+{
+  "x": 4,
+  "y": 2
+}
+```
 
 ## Port
 
@@ -31,29 +55,65 @@
 
 ***
 
-## Create game
+## Create Game
+### Body
+```json
+{
+  "playerCount": 3,
+}
+```
+* playerCount - int
+  * Sets the number of players in the game
+  * Must be either 3 or 4
+* seed (optional) - nullable int
+  * Sets the board layout seed
 
-## Get game status
+### Response
+```json
+{
+  "gameId": "1bb8991d-a358-4d9d-b806-a2a8b8301287"
+}
+```
+* gameId - string
 
-## Get available settlement locations
+## Get Game
 
-## Get available road locations
+## Get Available Settlement Locations
 
-## Get available city locations
+## Get Available Road Locations
 
-## Build settlement
+## Get Available City Locations
 
-## Build road
+## Build Settlement
 
-## Build city
+## Build Road
 
-## Roll dice
+## Build City
 
-## End turn
+## Roll Dice
 
-## Buy development card
+## End Turn
 
+## Buy Development Card
 
-## Move robber
+## Discard Resources
 
-## Steal resource
+## Move Robber
+
+## Steal Resource
+
+## Make Trade Offer
+
+## Trade With Bank
+
+## Embargo Player
+
+## Respond to Trade Offer
+
+## Play Knight Card
+
+## Play Monopoly Card
+
+## Play Road Building Card
+
+## Play Year of Plenty Card
