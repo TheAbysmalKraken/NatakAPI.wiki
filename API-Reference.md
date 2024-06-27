@@ -7,14 +7,53 @@
 
 ## Errors
 
-## Creating a game
+***
 
-## Getting game status
+## Board
 
-## User Actions
+## Building
 
-### Place initial settlement
+## Player
 
-### Place initial road
+## DetailedPlayer
 
-### Roll dice
+## Game
+
+## Hex
+
+## Point
+
+## Port
+
+## Road
+
+## TradeOffer
+
+***
+
+## Create game
+
+## Get game status
+
+## Get available settlement locations
+
+## Get available road locations
+
+## Get available city locations
+
+## Build settlement
+
+## Build road
+
+## Build city
+
+## Roll dice
+
+## End turn
+
+## Buy development card
+
+
+## Move robber
+
+## Steal resource
