@@ -6,8 +6,30 @@
 ## Authentication
 
 ## Errors
+```json
+{
+  "statusCode": 404
+  "message": "Game not found with specified identifier.",
+  "type": "Catan.GameNoFound"
+}
+```
+* **statusCode** - integer
+* **message** - string
+* **type** - string
 
 ***
+
+## PlayerColour
+Type: integer
+Possible values:
+* 0
+* 1
+* 2
+* 3
+
+## ResourceType
+
+## DevelopmentCardType
 
 ## Board
 * **hexes** - array of Hex
@@ -26,14 +48,54 @@
   }
 }
 ```
-* **playerColour** - int
+* **playerColour** - PlayerColour
   * Colour of player who owns the building
 * **point** - Point
   * Coordinates of the building
 
 ## Player
+* **colour** - PlayerColour
+* **knightsPlayed** - integer
+* **visibleVictoryPoints** - integer
+  * How many victory points the player has excluding victory point development cards
+* **totalResourceCards** - integer
+  * How many resource cards the player has
+* **totalDevelopmentCards** - integer
+  * How many development cards the player has
+* **hasLargestArmy** - bool
+* **hasLongestRoad** - bool
+* **remainingSettlements** - integer
+  * Number of settlements the player has left to use
+* **remainingRoads** - integer
+  * Number of roads the player has left to use
+* **embargoedPlayerColours** - array of PlayerColour
+  * Colours of other players that this player has embargoed
 
 ## DetailedPlayer
+* **colour** - PlayerColour
+* **knightsPlayed** - integer
+* **visibleVictoryPoints** - integer
+  * How many victory points the player has _excluding_ victory point development cards
+* **totalResourceCards** - integer
+  * How many resource cards the player has
+* **totalDevelopmentCards** - integer
+  * How many development cards the player has
+* **hasLargestArmy** - bool
+* **hasLongestRoad** - bool
+* **remainingSettlements** - integer
+  * Number of settlements the player has left to use
+* **remainingRoads** - integer
+  * Number of roads the player has left to use
+* **embargoedPlayerColours** - array of PlayerColour
+  * Colours of other players that this player has embargoed
+* **victoryPoints** - integer
+  * How many victory points the player has _including_ victory point development cards
+* **resourceCards** - dictionary<ResourceType, integer>
+  * The number of each type of resource card the player has
+* **playableDevelopmentCards** - dictionary<DevelopmentCardType, integer>
+  * The number of each type of development card the player has that _can_ be played this turn
+* **onHoldDevelopmentCards** - dictionary<DevelopmentCardType, integer>
+  * The number of each type of development card the player has that _cannot_ be played this turn
 
 ## Game
 
@@ -46,8 +108,8 @@
   "y": 2
 }
 ```
-* **x** - int
-* **y** - int
+* **x** - integer
+* **y** - integer
 
 ## Port
 
@@ -65,10 +127,10 @@
   "seed": 0
 }
 ```
-* **playerCount** - int
+* **playerCount** - integer
   * Sets the number of players in the game
   * Must be either 3 or 4
-* **seed** (optional) - nullable int
+* **seed** (optional) - nullable integer
   * Sets the board layout seed
 
 ### Response
