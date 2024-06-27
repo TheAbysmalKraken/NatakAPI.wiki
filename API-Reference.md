@@ -22,14 +22,64 @@
 ## PlayerColour
 Type: integer
 Possible values:
+* -1 (no colour/unowned)
 * 0
 * 1
 * 2
 * 3
 
 ## ResourceType
+* 0 - None
+* 1 - Lumber
+* 2 - Brick
+* 3 - Wool
+* 4 - Grain
+* 5 - Ore
+
+## HexType
+* 1 - Forest
+* 2 - Hill
+* 3 - Pasture
+* 4 - Field
+* 5 - Mountain
+* 6 - Desert
 
 ## DevelopmentCardType
+* 1 - Knight
+* 2 - Road Building
+* 3 - Year of Plenty
+* 4 - Monopoly
+* 5 - Victory Point
+
+## PortType
+* 1 - Lumber
+* 2 - Brick
+* 3 - Wool
+* 4 - Grain
+* 5 - Ore
+* 6 - Three-to-one
+
+## GamePhase
+* 0 - First round of setup
+* 1 - Second round of setup
+* 2 - Main game
+
+## GameSubPhase
+* 0 - Build settlement
+* 1 - Build road
+* 2 - Roll dice OR play development card
+* 3 - Roll dice
+* 4 - Trade OR build
+* 5 - Play turn
+* 6 - Move robber after rolling a 7
+* 7 - Move robber after playing a knight card before rolling
+* 8 - Move robber after playing a knight card after rolling
+* 9 - Steal a resource after rolling a 7
+* 10 - Steal a resource after playing a knight card before rolling
+* 11 - Steal a resource after playing a knight card after rolling
+* 12 - Discard resources
+* 13 - Build first road from a road building card
+* 14 - Build second road from a road building card
 
 ## Board
 * **hexes** - array of Hex
