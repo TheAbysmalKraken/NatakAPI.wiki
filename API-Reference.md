@@ -196,6 +196,46 @@ Possible values:
   * Colours of other players that this player has embargoed
 
 ## DetailedPlayer
+```json
+{
+  "victoryPoints": 3,
+  "resourceCards": {
+    "1": 2,
+    "2": 1,
+    "3": 0,
+    "4": 1,
+    "5": 0
+  },
+  "playableDevelopmentCards": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+  },
+  "onHoldDevelopmentCards": {
+    "1": 1,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0
+  },
+  "colour": 1,
+  "knightsPlayed": 0,
+  "visibleVictoryPoints": 2,
+  "totalResourceCards": 4,
+  "totalDevelopmentCards": 2,
+  "hasLargestArmy": false,
+  "hasLongestRoad": false,
+  "remainingSettlements": 3,
+  "remainingCities": 4,
+  "remainingRoads": 13,
+  "embargoedPlayerColours": [
+    2,
+    3
+  ]
+}
+```
 * **colour** - PlayerColour
 * **knightsPlayed** - integer
 * **visibleVictoryPoints** - integer
@@ -222,8 +262,26 @@ Possible values:
   * The number of each type of development card the player has that _cannot_ be played this turn
 
 ## Game
+```json
+```
 
 ## Hex
+```json
+{
+  "point": {
+    "x": 0,
+    "y": 2
+  },
+  "resource": 4,
+  "rollNumber": 12
+}
+```
+* **point** - Point
+  * Location of this hex on the board
+* **resource** - ResourceType
+  * The resource this hex produces when rolled
+* **rollNumber** - integer
+  * The roll number required for this hex to produce a resource
 
 ## Point
 ```json
@@ -236,10 +294,77 @@ Possible values:
 * **y** - integer
 
 ## Port
+```json
+{
+  "point": {
+    "x": 2,
+    "y": 0
+  },
+  "type": 1
+}
+```
+* **point** - Point
+  * The building location that allows access to this port
+* **type** - PortType
+  * The type of trade this port allows when a player settles on it
 
 ## Road
+```json
+{
+  "playerColour": -1,
+  "firstPoint": {
+    "x": 0,
+    "y": 3
+  },
+  "secondPoint": {
+    "x": 0,
+    "y": 2
+  }
+}
+```
+* **playerColour** - PlayerColour
+  * The colour of the player this road belongs to
+* **firstPoint** - Point
+  * One of the two building locations this road goes between
+* **secondPoint** - Point
+  * The other of the two building locations this road goes between
+
+**NOTE**: The two points of the road are not in a particular order
 
 ## TradeOffer
+```json
+{
+  "isActive": true,
+  "offer": {
+    "1": 0,
+    "2": 0,
+    "3": 2,
+    "4": 0,
+    "5": 0
+  },
+  "request": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 1
+  },
+  "rejectedBy": [
+    1,
+    3
+  ]
+}
+```
+* **isActive** - boolean
+  * True if the trade offer is open to be accepted/rejected
+* **offer** - Dictionary<ResourceType, integer>
+  * The number of each type of resource the current player is offering to give
+* **request** - Dictionary<ResourceType, integer>
+  * The number of each type of resource the current player wants to receive
+* **rejectedBy** - array of PlayerColour
+  * Player colours who have rejected the offer, either manually or automatically via embargo
+
+**NOTE**: Trade offers are automatically set to inactive if rejected by every player.
 
 ***
 
