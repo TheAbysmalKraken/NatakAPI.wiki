@@ -263,7 +263,1258 @@ Possible values:
 
 ## Game
 ```json
+{
+  "id": "a87a4fac-c0f9-49c3-81bf-f2cce49c9c82",
+  "playerCount": 4,
+  "currentPlayerColour": 2,
+  "gamePhase": 0,
+  "gameSubPhase": 0,
+  "player": {
+    "victoryPoints": 0,
+    "resourceCards": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "playableDevelopmentCards": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "onHoldDevelopmentCards": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "colour": 2,
+    "knightsPlayed": 0,
+    "visibleVictoryPoints": 0,
+    "totalResourceCards": 0,
+    "totalDevelopmentCards": 0,
+    "hasLargestArmy": false,
+    "hasLongestRoad": false,
+    "remainingSettlements": 5,
+    "remainingCities": 4,
+    "remainingRoads": 15,
+    "embargoedPlayerColours": []
+  },
+  "players": [
+    {
+      "colour": 2,
+      "knightsPlayed": 0,
+      "visibleVictoryPoints": 0,
+      "totalResourceCards": 0,
+      "totalDevelopmentCards": 0,
+      "hasLargestArmy": false,
+      "hasLongestRoad": false,
+      "remainingSettlements": 5,
+      "remainingCities": 4,
+      "remainingRoads": 15,
+      "embargoedPlayerColours": []
+    },
+    {
+      "colour": 1,
+      "knightsPlayed": 0,
+      "visibleVictoryPoints": 0,
+      "totalResourceCards": 0,
+      "totalDevelopmentCards": 0,
+      "hasLargestArmy": false,
+      "hasLongestRoad": false,
+      "remainingSettlements": 5,
+      "remainingCities": 4,
+      "remainingRoads": 15,
+      "embargoedPlayerColours": []
+    },
+    {
+      "colour": 0,
+      "knightsPlayed": 0,
+      "visibleVictoryPoints": 0,
+      "totalResourceCards": 0,
+      "totalDevelopmentCards": 0,
+      "hasLargestArmy": false,
+      "hasLongestRoad": false,
+      "remainingSettlements": 5,
+      "remainingCities": 4,
+      "remainingRoads": 15,
+      "embargoedPlayerColours": []
+    },
+    {
+      "colour": 3,
+      "knightsPlayed": 0,
+      "visibleVictoryPoints": 0,
+      "totalResourceCards": 0,
+      "totalDevelopmentCards": 0,
+      "hasLargestArmy": false,
+      "hasLongestRoad": false,
+      "remainingSettlements": 5,
+      "remainingCities": 4,
+      "remainingRoads": 15,
+      "embargoedPlayerColours": []
+    }
+  ],
+  "board": {
+    "hexes": [
+      {
+        "point": {
+          "x": 0,
+          "y": 2
+        },
+        "resource": 5,
+        "rollNumber": 9
+      },
+      {
+        "point": {
+          "x": 0,
+          "y": 3
+        },
+        "resource": 6,
+        "rollNumber": 0
+      },
+      {
+        "point": {
+          "x": 0,
+          "y": 4
+        },
+        "resource": 2,
+        "rollNumber": 10
+      },
+      {
+        "point": {
+          "x": 1,
+          "y": 1
+        },
+        "resource": 3,
+        "rollNumber": 10
+      },
+      {
+        "point": {
+          "x": 1,
+          "y": 2
+        },
+        "resource": 4,
+        "rollNumber": 11
+      },
+      {
+        "point": {
+          "x": 1,
+          "y": 3
+        },
+        "resource": 4,
+        "rollNumber": 3
+      },
+      {
+        "point": {
+          "x": 1,
+          "y": 4
+        },
+        "resource": 3,
+        "rollNumber": 5
+      },
+      {
+        "point": {
+          "x": 2,
+          "y": 0
+        },
+        "resource": 3,
+        "rollNumber": 8
+      },
+      {
+        "point": {
+          "x": 2,
+          "y": 1
+        },
+        "resource": 5,
+        "rollNumber": 9
+      },
+      {
+        "point": {
+          "x": 2,
+          "y": 2
+        },
+        "resource": 2,
+        "rollNumber": 6
+      },
+      {
+        "point": {
+          "x": 2,
+          "y": 3
+        },
+        "resource": 3,
+        "rollNumber": 12
+      },
+      {
+        "point": {
+          "x": 2,
+          "y": 4
+        },
+        "resource": 4,
+        "rollNumber": 11
+      },
+      {
+        "point": {
+          "x": 3,
+          "y": 0
+        },
+        "resource": 5,
+        "rollNumber": 6
+      },
+      {
+        "point": {
+          "x": 3,
+          "y": 1
+        },
+        "resource": 2,
+        "rollNumber": 2
+      },
+      {
+        "point": {
+          "x": 3,
+          "y": 2
+        },
+        "resource": 1,
+        "rollNumber": 8
+      },
+      {
+        "point": {
+          "x": 3,
+          "y": 3
+        },
+        "resource": 1,
+        "rollNumber": 5
+      },
+      {
+        "point": {
+          "x": 4,
+          "y": 0
+        },
+        "resource": 4,
+        "rollNumber": 4
+      },
+      {
+        "point": {
+          "x": 4,
+          "y": 1
+        },
+        "resource": 1,
+        "rollNumber": 4
+      },
+      {
+        "point": {
+          "x": 4,
+          "y": 2
+        },
+        "resource": 1,
+        "rollNumber": 3
+      }
+    ],
+    "roads": [
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 0,
+          "y": 3
+        },
+        "secondPoint": {
+          "x": 0,
+          "y": 2
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 1,
+          "y": 2
+        },
+        "secondPoint": {
+          "x": 1,
+          "y": 1
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 1,
+          "y": 2
+        },
+        "secondPoint": {
+          "x": 0,
+          "y": 2
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 1,
+          "y": 3
+        },
+        "secondPoint": {
+          "x": 0,
+          "y": 3
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 1,
+          "y": 4
+        },
+        "secondPoint": {
+          "x": 1,
+          "y": 3
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 2,
+          "y": 1
+        },
+        "secondPoint": {
+          "x": 2,
+          "y": 0
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 2,
+          "y": 1
+        },
+        "secondPoint": {
+          "x": 1,
+          "y": 1
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 2,
+          "y": 2
+        },
+        "secondPoint": {
+          "x": 1,
+          "y": 2
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 2,
+          "y": 3
+        },
+        "secondPoint": {
+          "x": 2,
+          "y": 2
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 2,
+          "y": 3
+        },
+        "secondPoint": {
+          "x": 1,
+          "y": 3
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 2,
+          "y": 4
+        },
+        "secondPoint": {
+          "x": 1,
+          "y": 4
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 2,
+          "y": 5
+        },
+        "secondPoint": {
+          "x": 2,
+          "y": 4
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 3,
+          "y": 0
+        },
+        "secondPoint": {
+          "x": 2,
+          "y": 0
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 3,
+          "y": 1
+        },
+        "secondPoint": {
+          "x": 2,
+          "y": 1
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 3,
+          "y": 2
+        },
+        "secondPoint": {
+          "x": 3,
+          "y": 1
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 3,
+          "y": 2
+        },
+        "secondPoint": {
+          "x": 2,
+          "y": 2
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 3,
+          "y": 3
+        },
+        "secondPoint": {
+          "x": 2,
+          "y": 3
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 3,
+          "y": 4
+        },
+        "secondPoint": {
+          "x": 3,
+          "y": 3
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 3,
+          "y": 4
+        },
+        "secondPoint": {
+          "x": 2,
+          "y": 4
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 3,
+          "y": 5
+        },
+        "secondPoint": {
+          "x": 2,
+          "y": 5
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 4,
+          "y": 0
+        },
+        "secondPoint": {
+          "x": 3,
+          "y": 0
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 4,
+          "y": 1
+        },
+        "secondPoint": {
+          "x": 4,
+          "y": 0
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 4,
+          "y": 1
+        },
+        "secondPoint": {
+          "x": 3,
+          "y": 1
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 4,
+          "y": 2
+        },
+        "secondPoint": {
+          "x": 3,
+          "y": 2
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 4,
+          "y": 3
+        },
+        "secondPoint": {
+          "x": 4,
+          "y": 2
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 4,
+          "y": 3
+        },
+        "secondPoint": {
+          "x": 3,
+          "y": 3
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 4,
+          "y": 4
+        },
+        "secondPoint": {
+          "x": 3,
+          "y": 4
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 4,
+          "y": 5
+        },
+        "secondPoint": {
+          "x": 4,
+          "y": 4
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 4,
+          "y": 5
+        },
+        "secondPoint": {
+          "x": 3,
+          "y": 5
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 5,
+          "y": 0
+        },
+        "secondPoint": {
+          "x": 4,
+          "y": 0
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 5,
+          "y": 1
+        },
+        "secondPoint": {
+          "x": 4,
+          "y": 1
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 5,
+          "y": 2
+        },
+        "secondPoint": {
+          "x": 5,
+          "y": 1
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 5,
+          "y": 2
+        },
+        "secondPoint": {
+          "x": 4,
+          "y": 2
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 5,
+          "y": 3
+        },
+        "secondPoint": {
+          "x": 4,
+          "y": 3
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 5,
+          "y": 4
+        },
+        "secondPoint": {
+          "x": 5,
+          "y": 3
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 5,
+          "y": 4
+        },
+        "secondPoint": {
+          "x": 4,
+          "y": 4
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 5,
+          "y": 5
+        },
+        "secondPoint": {
+          "x": 4,
+          "y": 5
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 6,
+          "y": 0
+        },
+        "secondPoint": {
+          "x": 5,
+          "y": 0
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 6,
+          "y": 1
+        },
+        "secondPoint": {
+          "x": 6,
+          "y": 0
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 6,
+          "y": 1
+        },
+        "secondPoint": {
+          "x": 5,
+          "y": 1
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 6,
+          "y": 2
+        },
+        "secondPoint": {
+          "x": 5,
+          "y": 2
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 6,
+          "y": 3
+        },
+        "secondPoint": {
+          "x": 6,
+          "y": 2
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 6,
+          "y": 3
+        },
+        "secondPoint": {
+          "x": 5,
+          "y": 3
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 6,
+          "y": 4
+        },
+        "secondPoint": {
+          "x": 5,
+          "y": 4
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 6,
+          "y": 5
+        },
+        "secondPoint": {
+          "x": 6,
+          "y": 4
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 6,
+          "y": 5
+        },
+        "secondPoint": {
+          "x": 5,
+          "y": 5
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 7,
+          "y": 0
+        },
+        "secondPoint": {
+          "x": 6,
+          "y": 0
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 7,
+          "y": 1
+        },
+        "secondPoint": {
+          "x": 6,
+          "y": 1
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 7,
+          "y": 2
+        },
+        "secondPoint": {
+          "x": 7,
+          "y": 1
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 7,
+          "y": 2
+        },
+        "secondPoint": {
+          "x": 6,
+          "y": 2
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 7,
+          "y": 3
+        },
+        "secondPoint": {
+          "x": 6,
+          "y": 3
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 7,
+          "y": 4
+        },
+        "secondPoint": {
+          "x": 7,
+          "y": 3
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 7,
+          "y": 4
+        },
+        "secondPoint": {
+          "x": 6,
+          "y": 4
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 7,
+          "y": 5
+        },
+        "secondPoint": {
+          "x": 6,
+          "y": 5
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 8,
+          "y": 0
+        },
+        "secondPoint": {
+          "x": 7,
+          "y": 0
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 8,
+          "y": 1
+        },
+        "secondPoint": {
+          "x": 8,
+          "y": 0
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 8,
+          "y": 1
+        },
+        "secondPoint": {
+          "x": 7,
+          "y": 1
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 8,
+          "y": 2
+        },
+        "secondPoint": {
+          "x": 7,
+          "y": 2
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 8,
+          "y": 3
+        },
+        "secondPoint": {
+          "x": 8,
+          "y": 2
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 8,
+          "y": 3
+        },
+        "secondPoint": {
+          "x": 7,
+          "y": 3
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 8,
+          "y": 4
+        },
+        "secondPoint": {
+          "x": 7,
+          "y": 4
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 8,
+          "y": 5
+        },
+        "secondPoint": {
+          "x": 8,
+          "y": 4
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 8,
+          "y": 5
+        },
+        "secondPoint": {
+          "x": 7,
+          "y": 5
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 9,
+          "y": 1
+        },
+        "secondPoint": {
+          "x": 8,
+          "y": 1
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 9,
+          "y": 2
+        },
+        "secondPoint": {
+          "x": 9,
+          "y": 1
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 9,
+          "y": 2
+        },
+        "secondPoint": {
+          "x": 8,
+          "y": 2
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 9,
+          "y": 3
+        },
+        "secondPoint": {
+          "x": 8,
+          "y": 3
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 9,
+          "y": 4
+        },
+        "secondPoint": {
+          "x": 9,
+          "y": 3
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 9,
+          "y": 4
+        },
+        "secondPoint": {
+          "x": 8,
+          "y": 4
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 10,
+          "y": 2
+        },
+        "secondPoint": {
+          "x": 9,
+          "y": 2
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 10,
+          "y": 3
+        },
+        "secondPoint": {
+          "x": 10,
+          "y": 2
+        }
+      },
+      {
+        "playerColour": -1,
+        "firstPoint": {
+          "x": 10,
+          "y": 3
+        },
+        "secondPoint": {
+          "x": 9,
+          "y": 3
+        }
+      }
+    ],
+    "settlements": [],
+    "cities": [],
+    "ports": [
+      {
+        "point": {
+          "x": 2,
+          "y": 0
+        },
+        "type": 1
+      },
+      {
+        "point": {
+          "x": 3,
+          "y": 0
+        },
+        "type": 1
+      },
+      {
+        "point": {
+          "x": 5,
+          "y": 0
+        },
+        "type": 6
+      },
+      {
+        "point": {
+          "x": 6,
+          "y": 0
+        },
+        "type": 6
+      },
+      {
+        "point": {
+          "x": 1,
+          "y": 1
+        },
+        "type": 5
+      },
+      {
+        "point": {
+          "x": 1,
+          "y": 2
+        },
+        "type": 5
+      },
+      {
+        "point": {
+          "x": 8,
+          "y": 1
+        },
+        "type": 2
+      },
+      {
+        "point": {
+          "x": 9,
+          "y": 1
+        },
+        "type": 2
+      },
+      {
+        "point": {
+          "x": 10,
+          "y": 2
+        },
+        "type": 6
+      },
+      {
+        "point": {
+          "x": 10,
+          "y": 3
+        },
+        "type": 6
+      },
+      {
+        "point": {
+          "x": 1,
+          "y": 3
+        },
+        "type": 3
+      },
+      {
+        "point": {
+          "x": 1,
+          "y": 4
+        },
+        "type": 3
+      },
+      {
+        "point": {
+          "x": 8,
+          "y": 4
+        },
+        "type": 6
+      },
+      {
+        "point": {
+          "x": 9,
+          "y": 4
+        },
+        "type": 6
+      },
+      {
+        "point": {
+          "x": 2,
+          "y": 5
+        },
+        "type": 6
+      },
+      {
+        "point": {
+          "x": 3,
+          "y": 5
+        },
+        "type": 6
+      },
+      {
+        "point": {
+          "x": 5,
+          "y": 5
+        },
+        "type": 4
+      },
+      {
+        "point": {
+          "x": 6,
+          "y": 5
+        },
+        "type": 4
+      }
+    ]
+  },
+  "winner": null,
+  "lastRoll": [
+    5,
+    1
+  ],
+  "largestArmyPlayer": null,
+  "longestRoadPlayer": null,
+  "remainingResourceCards": {
+    "1": 19,
+    "2": 19,
+    "3": 19,
+    "4": 19,
+    "5": 19
+  },
+  "remainingDevelopmentCards": [
+    1,
+    1,
+    3,
+    1,
+    2,
+    5,
+    1,
+    4,
+    1,
+    1,
+    5,
+    5,
+    1,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    4,
+    1,
+    3,
+    5,
+    2,
+    1
+  ],
+  "tradeOffer": {
+    "isActive": false,
+    "offer": {},
+    "request": {},
+    "rejectedBy": []
+  }
+}
 ```
+* **id** - string
+* **playerCount** - integer
+* **currentPlayerColour** - PlayerColour
+  * Colour of the player who's turn it is
+* **gamePhase** - GamePhase
+  * Used with gameSubPhase to give an indication of what actions the user can make
+* **gameSubPhase** - GameSubPhase
+  * Used with gamePhase to give an indication of what actions the user can make
+* **player** - DetailedPlayer
+  * Detailed information for the player the request was sent by
+* **players** - array of Player
+  * Contains all players, including the player the request was sent by
+* **board** - Board
+  * Current state of the board
+* **winner** - nullable PlayerColour
+  * If someone has won the game, this will be not-null and the colour of the winning player
+* **lastRoll** - array of integer
+  * The two integers most recently rolled by the dice
+* **largestArmyPlayer** - nullable PlayerColour
+  * Colour of the player with the largest army
+* **longestRoadPlayer** - nullable PlayerColour
+  * Colour of the player with the longest road
+* **remainingResourceCards** - Dictionary<ResourceType, integer>
+  * Number of remaining resource cards for players to draw from
+* **remainingDevelopmentCards** - array of DevelopmentCardType
+  * Ordered list of remaining development cards
+* **tradeOffer** - TradeOffer
+  * The trade offer, either active or inactive
 
 ## Hex
 ```json
