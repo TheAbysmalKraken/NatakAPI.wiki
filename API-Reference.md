@@ -8,7 +8,7 @@
 {
   "statusCode": 404
   "message": "Game not found with specified identifier.",
-  "type": "Catan.GameNoFound"
+  "type": "Catan.GameNotFound"
 }
 ```
 * **statusCode** - integer
@@ -1733,34 +1733,233 @@ Returns an array of [Point](https://github.com/TheAbysmalKraken/CatanAPI/wiki/AP
 ```
 
 ## Build Settlement
+### Route
+`POST {gameId}/build/settlement`
+
+### Request Body
+```json
+{
+  "point": {
+    "x": 2,
+    "y": 3
+  }
+}
+```
+* **point** - Point
+
+### Success Response
+`204`
 
 ## Build Road
+### Route
+`POST {gameId}/build/road`
+
+### Request Body
+```json
+{
+  "firstPoint": {
+    "x": 2,
+    "y": 3
+  },
+  "secondPoint": {
+    "x": 3,
+    "y": 3
+  }
+}
+```
+* **firstPoint** - Point
+* **secondPoint** - Point
+
+### Success Response
+`204`
 
 ## Build City
+### Route
+`POST {gameId}/build/settlement`
+
+### Request Body
+```json
+{
+  "point": {
+    "x": 2,
+    "y": 3
+  }
+}
+```
+* **point** - Point
+
+### Success Response
+`204`
 
 ## Roll Dice
+### Route
+`POST {gameId}/roll`
+
+### Success Response
+`204`
 
 ## End Turn
+### Route
+`POST {gameId}/end-turn`
+
+### Success Response
+`204`
 
 ## Buy Development Card
+### Route
+`POST {gameId}/buy/development-card`
+
+### Success Response
+`204`
 
 ## Discard Resources
+### Route
+`POST {gameId}/{playerColour}/discard-resources`
+
+### Request Body
+```json
+{
+  "resources": {
+    "0": 1,
+    "1": 2,
+    "2": 0,
+    "3": 0,
+    "4": 0
+  }
+}
+```
+* **resources** - Dictionary<ResourceType, integer>
+  * A dictionary representing how many of each resource type the player wants to discard
+
+### Success Response
+`204`
 
 ## Move Robber
+### Route
+`POST {gameId}/move-robber`
+
+### Request Body
+```json
+{
+  "moveRobberTo": {
+    "x": 2,
+    "y": 3
+  }
+}
+```
+* **moveRobberTo** - Point
+
+### Success Response
+`204`
 
 ## Steal Resource
+### Route
+`POST {gameId}/steal-resource`
+
+### Request Body
+```json
+{
+  "victimColour": 2
+}
+```
+* **victimColour** - PlayerColour
+  * Colour of the player to steal from
+
+### Success Response
+`204`
 
 ## Make Trade Offer
+### Route
+`POST {gameId}/trade/player`
+
+### Request Body
+```json
+{
+  "point": {
+    "x": 2,
+    "y": 3
+  }
+}
+```
+* **point** - Point
+
+### Success Response
+`204`
 
 ## Trade With Bank
+### Route
+`POST {gameId}/trade/bank`
+
+### Request Body
+```json
+{
+  "point": {
+    "x": 2,
+    "y": 3
+  }
+}
+```
+* **point** - Point
+
+### Success Response
+`204`
 
 ## Embargo Player
+### Route
+`POST {gameId}/{playerColour}/embargo-player`
+
+### Request Body
+```json
+{
+  "playerColourToEmbargo": 2
+}
+```
+* **playerColourToEmbargo** - PlayerColour
+
+### Success Response
+`204`
 
 ## Respond to Trade Offer
+### Route
+`POST {gameId}/trade/player/{accept}`
+
+### Success Response
+`204`
 
 ## Play Knight Card
+### Route
+`POST {gameId}/play-development-card/knight`
+
+### Request Body
+```json
+{
+  "moveRobberTo": {
+    "x": 2,
+    "y": 3
+  },
+  "playerToStealFrom": 2
+}
+```
+* **moveRobberTo** - Point
+* **playerToStealFrom** - PlayerColour
+
+### Success Response
+`204`
 
 ## Play Monopoly Card
+### Route
+`POST {gameId}/play-development-card/monopoly`
+
+### Request Body
+```json
+{
+  "resource": 3
+}
+```
+* **resource** - ResourceType
+
+### Success Response
+`204`
 
 ## Play Road Building Card
 
