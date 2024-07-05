@@ -1621,6 +1621,9 @@ Possible values:
 
 # Endpoints
 ## Create Game
+### Route
+`POST`
+
 ### Request Body
 ```json
 {
@@ -1635,6 +1638,7 @@ Possible values:
   * Sets the board layout seed
 
 ### Success Response
+`200`
 ```json
 {
   "gameId": "1bb8991d-a358-4d9d-b806-a2a8b8301287"
@@ -1643,12 +1647,90 @@ Possible values:
 * **gameId** - string
 
 ## Get Game
+### Route
+`GET {gameId}/{playerColour}`
+
+### Success Response
+`200`
+Returns a [Game](https://github.com/TheAbysmalKraken/CatanAPI/wiki/API-Reference/#game) object.
 
 ## Get Available Settlement Locations
+### Route
+`GET {gameId}/{playerColour}/available-settlement-locations`
+
+### Query Parameters
+* **isSetup** (optional) - boolean (default = true)
+  * Set to true during the initial settlement placements (GamePhase 0 and 1)
+
+### Success Response
+`200`
+Returns an array of [Point](https://github.com/TheAbysmalKraken/CatanAPI/wiki/API-Reference/#point) objects.
+```json
+[
+  {
+    "x": 0,
+    "y": 2
+  },
+  {
+    "x": 0,
+    "y": 3
+  }
+]
+```
 
 ## Get Available Road Locations
+### Route
+`GET {gameId}/{playerColour}/available-road-locations`
+
+### Success Response
+`200`
+Returns an array of [Road](https://github.com/TheAbysmalKraken/CatanAPI/wiki/API-Reference/#road) objects.
+```json
+[
+  {
+    "playerColour": -1,
+    "firstPoint": {
+      "x": 0,
+      "y": 3
+    },
+    "secondPoint": {
+      "x": 0,
+      "y": 2
+    }
+  },
+  {
+    "playerColour": -1,
+    "firstPoint": {
+      "x": 1,
+      "y": 2
+    },
+    "secondPoint": {
+      "x": 0,
+      "y": 2
+    }
+  }
+]
+```
 
 ## Get Available City Locations
+### Route
+`GET {gameId}/{playerColour}/available-city-locations`
+
+### Success Response
+`200`
+Returns an array of [Point](https://github.com/TheAbysmalKraken/CatanAPI/wiki/API-Reference/#point) objects.
+```json
+[
+  {
+    "x": 0,
+    "y": 2
+  },
+  {
+    "x": 0,
+    "y": 3
+  }
+]
+```
 
 ## Build Settlement
 
