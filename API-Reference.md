@@ -1,7 +1,10 @@
+The Catan API is based on HTTP REST conventions, accepts JSON request bodies and returns JSON response bodies.
+
 # Base URL
 `https://dev-opencatan-api.azurewebsites.net/api/catan/`
 
 # Authentication
+Currently none.
 
 # Errors
 ```json
