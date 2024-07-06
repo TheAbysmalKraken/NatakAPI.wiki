@@ -1621,10 +1621,11 @@ Possible values:
 
 # Endpoints
 ## Create Game
-### Route
+**Route**
+
 `POST`
 
-### Request Body
+**Request Body**
 ```json
 {
   "playerCount": 3,
@@ -1637,8 +1638,10 @@ Possible values:
 * **seed** (optional) - nullable integer
   * Sets the board layout seed
 
-### Success Response
+**Success Response**
+
 `200`
+
 ```json
 {
   "gameId": "1bb8991d-a358-4d9d-b806-a2a8b8301287"
@@ -1647,23 +1650,29 @@ Possible values:
 * **gameId** - string
 
 ## Get Game
-### Route
+**Route**
+
 `GET {gameId}/{playerColour}`
 
-### Success Response
+**Success Response**
+
 `200`
+
 Returns a [Game](https://github.com/TheAbysmalKraken/CatanAPI/wiki/API-Reference/#game) object.
 
 ## Get Available Settlement Locations
-### Route
+**Route**
+
 `GET {gameId}/{playerColour}/available-settlement-locations`
 
-### Query Parameters
+**Query Parameters**
 * **isSetup** (optional) - boolean (default = true)
   * Set to true during the initial settlement placements (GamePhase 0 and 1)
 
-### Success Response
+**Success Response**
+
 `200`
+
 Returns an array of [Point](https://github.com/TheAbysmalKraken/CatanAPI/wiki/API-Reference/#point) objects.
 ```json
 [
@@ -1679,11 +1688,14 @@ Returns an array of [Point](https://github.com/TheAbysmalKraken/CatanAPI/wiki/AP
 ```
 
 ## Get Available Road Locations
-### Route
+**Route**
+
 `GET {gameId}/{playerColour}/available-road-locations`
 
-### Success Response
+**Success Response**
+
 `200`
+
 Returns an array of [Road](https://github.com/TheAbysmalKraken/CatanAPI/wiki/API-Reference/#road) objects.
 ```json
 [
@@ -1713,11 +1725,14 @@ Returns an array of [Road](https://github.com/TheAbysmalKraken/CatanAPI/wiki/API
 ```
 
 ## Get Available City Locations
-### Route
+**Route**
+
 `GET {gameId}/{playerColour}/available-city-locations`
 
-### Success Response
+**Success Response**
+
 `200`
+
 Returns an array of [Point](https://github.com/TheAbysmalKraken/CatanAPI/wiki/API-Reference/#point) objects.
 ```json
 [
@@ -1733,10 +1748,11 @@ Returns an array of [Point](https://github.com/TheAbysmalKraken/CatanAPI/wiki/AP
 ```
 
 ## Build Settlement
-### Route
+**Route**
+
 `POST {gameId}/build/settlement`
 
-### Request Body
+**Request Body**
 ```json
 {
   "point": {
@@ -1747,14 +1763,16 @@ Returns an array of [Point](https://github.com/TheAbysmalKraken/CatanAPI/wiki/AP
 ```
 * **point** - Point
 
-### Success Response
+**Success Response**
+
 `204`
 
 ## Build Road
-### Route
+**Route**
+
 `POST {gameId}/build/road`
 
-### Request Body
+**Request Body**
 ```json
 {
   "firstPoint": {
@@ -1770,14 +1788,16 @@ Returns an array of [Point](https://github.com/TheAbysmalKraken/CatanAPI/wiki/AP
 * **firstPoint** - Point
 * **secondPoint** - Point
 
-### Success Response
+**Success Response**
+
 `204`
 
 ## Build City
-### Route
+**Route**
+
 `POST {gameId}/build/settlement`
 
-### Request Body
+**Request Body**
 ```json
 {
   "point": {
@@ -1788,35 +1808,43 @@ Returns an array of [Point](https://github.com/TheAbysmalKraken/CatanAPI/wiki/AP
 ```
 * **point** - Point
 
-### Success Response
+**Success Response**
+
 `204`
 
 ## Roll Dice
-### Route
+**Route**
+
 `POST {gameId}/roll`
 
-### Success Response
+**Success Response**
+
 `204`
 
 ## End Turn
-### Route
+**Route**
+
 `POST {gameId}/end-turn`
 
-### Success Response
+**Success Response**
+
 `204`
 
 ## Buy Development Card
-### Route
+**Route**
+
 `POST {gameId}/buy/development-card`
 
-### Success Response
+**Success Response**
+
 `204`
 
 ## Discard Resources
-### Route
+**Route**
+
 `POST {gameId}/{playerColour}/discard-resources`
 
-### Request Body
+**Request Body**
 ```json
 {
   "resources": {
@@ -1831,14 +1859,16 @@ Returns an array of [Point](https://github.com/TheAbysmalKraken/CatanAPI/wiki/AP
 * **resources** - Dictionary<ResourceType, integer>
   * A dictionary representing how many of each resource type the player wants to discard
 
-### Success Response
+**Success Response**
+
 `204`
 
 ## Move Robber
-### Route
+**Route**
+
 `POST {gameId}/move-robber`
 
-### Request Body
+**Request Body**
 ```json
 {
   "moveRobberTo": {
@@ -1849,14 +1879,16 @@ Returns an array of [Point](https://github.com/TheAbysmalKraken/CatanAPI/wiki/AP
 ```
 * **moveRobberTo** - Point
 
-### Success Response
+**Success Response**
+
 `204`
 
 ## Steal Resource
-### Route
+**Route**
+
 `POST {gameId}/steal-resource`
 
-### Request Body
+**Request Body**
 ```json
 {
   "victimColour": 2
@@ -1865,50 +1897,71 @@ Returns an array of [Point](https://github.com/TheAbysmalKraken/CatanAPI/wiki/AP
 * **victimColour** - PlayerColour
   * Colour of the player to steal from
 
-### Success Response
+**Success Response**
+
 `204`
 
 ## Make Trade Offer
-### Route
+**Route**
+
 `POST {gameId}/trade/player`
 
-### Request Body
+**Request Body**
 ```json
 {
-  "point": {
-    "x": 2,
-    "y": 3
+  "offer": {
+    "0": 1,
+    "1": 2,
+    "2": 0,
+    "3": 0,
+    "4": 0
+  },
+  "request": {
+    "0": 0,
+    "1": 0,
+    "2": 1,
+    "3": 1,
+    "4": 1
   }
 }
 ```
-* **point** - Point
+* **offer** - Dictionary<ResourceType, integer>
+  * A dictionary representing how many of each resource type the player wants to give away in the trade
+* **request** - Dictionary<ResourceType, integer>
+  * A dictionary representing how many of each resource type the player wants to receive from the trade
 
-### Success Response
+**Success Response**
+
 `204`
 
 ## Trade With Bank
-### Route
+**Route**
+
 `POST {gameId}/trade/bank`
 
-### Request Body
+**Request Body**
 ```json
 {
-  "point": {
-    "x": 2,
-    "y": 3
-  }
+  "resourceToGive": 3,
+  "resourceToGet": 4
 }
 ```
-* **point** - Point
+* **resourceToGive** - ResourceType
+  * The type of resource the player is giving to the bank
+  * Will trade at the best rate the player has available
+* **resourceToGet** - ResourceType
+  * The type of resource the player wants to receive
 
-### Success Response
+**Success Response**
+
 `204`
 
 ## Embargo Player
-### Route
+**Route**
+
 `POST {gameId}/{playerColour}/embargo-player`
 
-### Request Body
+**Request Body**
 ```json
 {
   "playerColourToEmbargo": 2
@@ -1916,21 +1969,25 @@ Returns an array of [Point](https://github.com/TheAbysmalKraken/CatanAPI/wiki/AP
 ```
 * **playerColourToEmbargo** - PlayerColour
 
-### Success Response
+**Success Response**
+
 `204`
 
 ## Respond to Trade Offer
-### Route
+**Route**
+
 `POST {gameId}/trade/player/{accept}`
 
-### Success Response
+**Success Response**
+
 `204`
 
 ## Play Knight Card
-### Route
+**Route**
+
 `POST {gameId}/play-development-card/knight`
 
-### Request Body
+**Request Body**
 ```json
 {
   "moveRobberTo": {
@@ -1943,14 +2000,16 @@ Returns an array of [Point](https://github.com/TheAbysmalKraken/CatanAPI/wiki/AP
 * **moveRobberTo** - Point
 * **playerToStealFrom** - PlayerColour
 
-### Success Response
+**Success Response**
+
 `204`
 
 ## Play Monopoly Card
-### Route
+**Route**
+
 `POST {gameId}/play-development-card/monopoly`
 
-### Request Body
+**Request Body**
 ```json
 {
   "resource": 3
@@ -1958,9 +2017,60 @@ Returns an array of [Point](https://github.com/TheAbysmalKraken/CatanAPI/wiki/AP
 ```
 * **resource** - ResourceType
 
-### Success Response
+**Success Response**
+
 `204`
 
 ## Play Road Building Card
+**Route**
+
+`POST {gameId}/play-development-card/road-building`
+
+**Request Body**
+```json
+{
+  "firstRoadFirstPoint": {
+    "x": 2,
+    "y": 3
+  },
+  "firstRoadSecondPoint": {
+    "x": 3,
+    "y": 3
+  },
+  "secondRoadFirstPoint": {
+    "x": 3,
+    "y": 3
+  },
+  "secondRoadSecondPoint": {
+    "x": 4,
+    "y": 3
+  }
+}
+```
+* **firstRoadFirstPoint** - Point
+* **firstRoadSecondPoint** - Point
+* **secondRoadFirstPoint** - Point
+* **secondRoadSecondPoint** - Point
+
+**Success Response**
+
+`204`
 
 ## Play Year of Plenty Card
+**Route**
+
+`POST {gameId}/play-development-card/year-of-plenty`
+
+**Request Body**
+```json
+{
+  "firstResource": 3,
+  "secondResource": 4
+}
+```
+* **firstResource** - ResourceType
+* **secondResource** - ResourceType
+
+**Success Response**
+
+`204`
