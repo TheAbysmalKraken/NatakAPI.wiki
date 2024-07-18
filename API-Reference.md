@@ -415,33 +415,7 @@ Possible values:
     "4": 19,
     "5": 19
   },
-  "remainingDevelopmentCards": [
-    1,
-    1,
-    3,
-    1,
-    2,
-    5,
-    1,
-    4,
-    1,
-    1,
-    5,
-    5,
-    1,
-    5,
-    1,
-    1,
-    1,
-    1,
-    1,
-    4,
-    1,
-    3,
-    5,
-    2,
-    1
-  ],
+  "remainingDevelopmentCards": 25,
   "tradeOffer": {
     "isActive": false,
     "offer": {},
@@ -474,8 +448,8 @@ Possible values:
   * Colour of the player with the longest road
 * **remainingResourceCards** - Dictionary<ResourceType, integer>
   * Number of remaining resource cards for players to draw from
-* **remainingDevelopmentCards** - array of DevelopmentCardType
-  * Ordered list of remaining development cards
+* **remainingDevelopmentCards** - integer
+  * Total number of remaining development cards
 * **tradeOffer** - TradeOffer
   * The trade offer, either active or inactive
 
