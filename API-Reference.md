@@ -62,27 +62,28 @@ Possible values:
 * 5 - Ore
 * 6 - Three-to-one
 
-## GamePhase
-* 0 - First round of setup
-* 1 - Second round of setup
-* 2 - Main game
+## GameState
+* 0 - A player is placing their first settlement
+* 1 - A player is placing their first road
+* 2 - A player has finished their first setup turn
+* 3 - A player is placing their second settlement
+* 4 - A player is placing their second road
+* 5 - A player has finished their second setup turn
+* 6 - Before the current player has rolled
+* 7 - After the current player has rolled
+* 8 - At least one player must finish discarding resources
+* 9 - The robber must be moved
+* 10 - The game is finished
 
-## GameSubPhase
-* 0 - Build settlement
-* 1 - Build road
-* 2 - Roll dice OR play development card
-* 3 - Roll dice
-* 4 - Trade OR build
-* 5 - Play turn
-* 6 - Move robber after rolling a 7
-* 7 - Move robber after playing a knight card before rolling
-* 8 - Move robber after playing a knight card after rolling
-* 9 - Steal a resource after rolling a 7
-* 10 - Steal a resource after playing a knight card before rolling
-* 11 - Steal a resource after playing a knight card after rolling
-* 12 - Discard resources
-* 13 - Build first road from a road building card
-* 14 - Build second road from a road building card
+## ActionType
+* 0 - Build a settlement
+* 1 - Build a road
+* 2 - Build a city
+* 3 - Roll the dice
+* 4 - End turn
+* 5 - Make a trade offer or trade with bank
+* 6 - Play a development card
+* 7 - Move the robber
 
 ***
 # Objects
