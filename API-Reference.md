@@ -914,6 +914,23 @@ Returns an array of [Point](https://github.com/TheAbysmalKraken/CatanAPI/wiki/AP
 
 `204`
 
+## Remove Embargo
+**Route**
+
+`POST {gameId}/{playerColour}/remove-embargo`
+
+**Request Body**
+```json
+{
+  "playerColourToEmbargo": 2
+}
+```
+* **playerColourToRemoveEmbargoOn** - PlayerColour
+
+**Success Response**
+
+`204`
+
 ## Respond to Trade Offer
 **Route**
 
@@ -923,23 +940,19 @@ Returns an array of [Point](https://github.com/TheAbysmalKraken/CatanAPI/wiki/AP
 
 `204`
 
+## Cancel Trade Offer
+**Route**
+
+`POST {gameId}/trade/player/cancel`
+
+**Success Response**
+
+`204`
+
 ## Play Knight Card
 **Route**
 
 `POST {gameId}/play-development-card/knight`
-
-**Request Body**
-```json
-{
-  "moveRobberTo": {
-    "x": 2,
-    "y": 3
-  },
-  "playerToStealFrom": 2
-}
-```
-* **moveRobberTo** - Point
-* **playerToStealFrom** - PlayerColour
 
 **Success Response**
 
