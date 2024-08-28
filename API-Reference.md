@@ -271,8 +271,10 @@ Possible values:
   "id": "a87a4fac-c0f9-49c3-81bf-f2cce49c9c82",
   "playerCount": 4,
   "currentPlayerColour": 2,
-  "gamePhase": 0,
-  "gameSubPhase": 0,
+  "gameState": 0,
+  "actions": [
+    0
+  ],
   "player": {
     "victoryPoints": 0,
     "resourceCards": {
@@ -429,10 +431,11 @@ Possible values:
 * **playerCount** - integer
 * **currentPlayerColour** - PlayerColour
   * Colour of the player who's turn it is
-* **gamePhase** - GamePhase
-  * Used with gameSubPhase to give an indication of what actions the user can make
-* **gameSubPhase** - GameSubPhase
-  * Used with gamePhase to give an indication of what actions the user can make
+* **gameState** - GameState
+  * Used to give an indication of what actions can be performed
+* **actions** - array of ActionType
+  * An array of the actions the current player is allowed to perform
+  * Only based on the current GameState. Does not check, for example, that the player _has_ a development card to play even if they are _allowed_ to play one
 * **player** - DetailedPlayer
   * Detailed information for the player the request was sent by
 * **players** - array of Player
