@@ -25,14 +25,14 @@ Currently none.
 Type: integer
 
 Possible values:
-* -1 (no colour/unowned)
-* 0
+* 0 (no colour/unowned)
 * 1
 * 2
 * 3
+* 4
 
 ## ResourceType
-* 0 - None
+* 0 - Desert
 * 1 - Lumber
 * 2 - Brick
 * 3 - Wool
@@ -40,27 +40,27 @@ Possible values:
 * 5 - Ore
 
 ## HexType
+* 0 - Desert
 * 1 - Forest
 * 2 - Hill
 * 3 - Pasture
 * 4 - Field
 * 5 - Mountain
-* 6 - Desert
 
 ## DevelopmentCardType
-* 1 - Knight
-* 2 - Road Building
-* 3 - Year of Plenty
-* 4 - Monopoly
-* 5 - Victory Point
+* 0 - Knight
+* 1 - Road Building
+* 2 - Year of Plenty
+* 3 - Monopoly
+* 4 - Victory Point
 
 ## PortType
+* 0 - Three-to-one
 * 1 - Lumber
 * 2 - Brick
 * 3 - Wool
 * 4 - Grain
 * 5 - Ore
-* 6 - Three-to-one
 
 ## GameState
 * 0 - A player is placing their first settlement
