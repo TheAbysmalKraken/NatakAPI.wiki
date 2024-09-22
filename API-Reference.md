@@ -68,10 +68,11 @@ Possible values:
 * 2 - A player has finished a setup turn
 * 3 - Before the current player has rolled
 * 4 - After the current player has rolled
-* 5 - At least one player must finish discarding resources
-* 6 - The robber must be moved
-* 7 - A resource must be stolen
-* 8 - The game is finished
+* 5 - Building road building roads
+* 6 - At least one player must finish discarding resources
+* 7 - The robber must be moved
+* 8 - A resource must be stolen
+* 9 - The game is finished
 
 ## ActionType
 * 0 - Build a settlement
@@ -981,32 +982,6 @@ Returns an array of [Point](https://github.com/TheAbysmalKraken/CatanAPI/wiki/AP
 **Route**
 
 `POST {gameId}/play-development-card/road-building`
-
-**Request Body**
-```json
-{
-  "firstRoadFirstPoint": {
-    "x": 2,
-    "y": 3
-  },
-  "firstRoadSecondPoint": {
-    "x": 3,
-    "y": 3
-  },
-  "secondRoadFirstPoint": {
-    "x": 3,
-    "y": 3
-  },
-  "secondRoadSecondPoint": {
-    "x": 4,
-    "y": 3
-  }
-}
-```
-* **firstRoadFirstPoint** - Point
-* **firstRoadSecondPoint** - Point
-* **secondRoadFirstPoint** - Point
-* **secondRoadSecondPoint** - Point
 
 **Success Response**
 
