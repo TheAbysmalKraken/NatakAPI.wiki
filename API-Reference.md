@@ -63,17 +63,15 @@ Possible values:
 * 5 - Ore
 
 ## GameState
-* 0 - A player is placing their first settlement
-* 1 - A player is placing their first road
-* 2 - A player has finished their first setup turn
-* 3 - A player is placing their second settlement
-* 4 - A player is placing their second road
-* 5 - A player has finished their second setup turn
-* 6 - Before the current player has rolled
-* 7 - After the current player has rolled
-* 8 - At least one player must finish discarding resources
-* 9 - The robber must be moved
-* 10 - The game is finished
+* 0 - A player is placing a setup settlement
+* 1 - A player is placing a setup road
+* 2 - A player has finished a setup turn
+* 3 - Before the current player has rolled
+* 4 - After the current player has rolled
+* 5 - At least one player must finish discarding resources
+* 6 - The robber must be moved
+* 7 - A resource must be stolen
+* 8 - The game is finished
 
 ## ActionType
 * 0 - Build a settlement
@@ -83,7 +81,9 @@ Possible values:
 * 4 - End turn
 * 5 - Make a trade offer or trade with bank
 * 6 - Play a development card
-* 7 - Move the robber
+* 7 - Discard resources
+* 8 - Move the robber
+* 9 - Steal a resource
 
 ***
 # Objects
@@ -173,6 +173,7 @@ Possible values:
   "totalDevelopmentCards": 0,
   "hasLargestArmy": false,
   "hasLongestRoad": false,
+  "cardsToDiscard": 0,
   "remainingSettlements": 3,
   "remainingCities": 4,
   "remainingRoads": 13,
@@ -192,6 +193,8 @@ Possible values:
   * How many development cards the player has
 * **hasLargestArmy** - bool
 * **hasLongestRoad** - bool
+* **cardsToDiscard** - integer
+  * How many resource cards the player is required to discard
 * **remainingSettlements** - integer
   * Number of settlements the player has left to use
 * **remainingRoads** - integer
@@ -231,6 +234,7 @@ Possible values:
   "totalDevelopmentCards": 2,
   "hasLargestArmy": false,
   "hasLongestRoad": false,
+  "cardsToDiscard": 0,
   "remainingSettlements": 3,
   "remainingCities": 4,
   "remainingRoads": 13,
@@ -250,6 +254,8 @@ Possible values:
   * How many development cards the player has
 * **hasLargestArmy** - bool
 * **hasLongestRoad** - bool
+* **cardsToDiscard** - integer
+  * How many resource cards the player is required to discard
 * **remainingSettlements** - integer
   * Number of settlements the player has left to use
 * **remainingRoads** - integer
@@ -604,11 +610,7 @@ Returns a [Game](https://github.com/TheAbysmalKraken/CatanAPI/wiki/API-Reference
 ## Get Available Settlement Locations
 **Route**
 
-`GET {gameId}/{playerColour}/available-settlement-locations`
-
-**Query Parameters**
-* **isSetup** (optional) - boolean (default = true)
-  * Set to true during the initial settlement placements (GamePhase 0 and 1)
+`GET {gameId}/available-settlement-locations`
 
 **Success Response**
 
@@ -631,7 +633,7 @@ Returns an array of [Point](https://github.com/TheAbysmalKraken/CatanAPI/wiki/AP
 ## Get Available Road Locations
 **Route**
 
-`GET {gameId}/{playerColour}/available-road-locations`
+`GET {gameId}/available-road-locations`
 
 **Success Response**
 
@@ -668,7 +670,7 @@ Returns an array of [Road](https://github.com/TheAbysmalKraken/CatanAPI/wiki/API
 ## Get Available City Locations
 **Route**
 
-`GET {gameId}/{playerColour}/available-city-locations`
+`GET {gameId}/available-city-locations`
 
 **Success Response**
 
