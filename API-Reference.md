@@ -1,7 +1,7 @@
-The Catan API is based on HTTP REST conventions, accepts JSON request bodies and returns JSON response bodies.
+The Natak API is based on HTTP REST conventions, accepts JSON request bodies and returns JSON response bodies.
 
 # Base URL
-`https://dev-opencatan-api.azurewebsites.net/api/catan/`
+`https://natak-api.azurewebsites.net/api/natak/`
 
 # Authentication
 Currently none.
@@ -11,7 +11,7 @@ Currently none.
 {
   "statusCode": 404
   "message": "Game not found with specified identifier.",
-  "type": "Catan.GameNotFound"
+  "type": "Natak.GameNotFound"
 }
 ```
 * **statusCode** - integer
@@ -606,7 +606,7 @@ Possible values:
 
 `200`
 
-Returns a [Game](https://github.com/TheAbysmalKraken/CatanAPI/wiki/API-Reference/#game) object.
+Returns a [Game](https://github.com/TheAbysmalKraken/NatakAPI/wiki/API-Reference/#game) object.
 
 ## Get Available Settlement Locations
 **Route**
@@ -617,7 +617,7 @@ Returns a [Game](https://github.com/TheAbysmalKraken/CatanAPI/wiki/API-Reference
 
 `200`
 
-Returns an array of [Point](https://github.com/TheAbysmalKraken/CatanAPI/wiki/API-Reference/#point) objects.
+Returns an array of [Point](https://github.com/TheAbysmalKraken/NatakAPI/wiki/API-Reference/#point) objects.
 ```json
 [
   {
@@ -640,7 +640,7 @@ Returns an array of [Point](https://github.com/TheAbysmalKraken/CatanAPI/wiki/AP
 
 `200`
 
-Returns an array of [Road](https://github.com/TheAbysmalKraken/CatanAPI/wiki/API-Reference/#road) objects.
+Returns an array of [Road](https://github.com/TheAbysmalKraken/NatakAPI/wiki/API-Reference/#road) objects.
 ```json
 [
   {
@@ -677,7 +677,7 @@ Returns an array of [Road](https://github.com/TheAbysmalKraken/CatanAPI/wiki/API
 
 `200`
 
-Returns an array of [Point](https://github.com/TheAbysmalKraken/CatanAPI/wiki/API-Reference/#point) objects.
+Returns an array of [Point](https://github.com/TheAbysmalKraken/NatakAPI/wiki/API-Reference/#point) objects.
 ```json
 [
   {
