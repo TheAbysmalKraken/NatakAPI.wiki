@@ -10,8 +10,8 @@ Currently none.
 ```json
 {
   "statusCode": 404
-  "message": "Game not found with specified identifier.",
-  "type": "Natak.GameNotFound"
+  "message": "Game not found by specified identifier.",
+  "type": "Game.NotFound"
 }
 ```
 * **statusCode** - integer
