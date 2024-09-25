@@ -22,9 +22,6 @@ Currently none.
 
 # Enums
 ## PlayerColour
-Type: integer
-
-Possible values:
 * 0 (no colour/unowned)
 * 1
 * 2
@@ -32,58 +29,58 @@ Possible values:
 * 4
 
 ## ResourceType
-* 0 - Desert
-* 1 - Lumber
-* 2 - Brick
-* 3 - Wool
-* 4 - Grain
-* 5 - Ore
+* 0 - None
+* 1 - Wood
+* 2 - Clay
+* 3 - Animal
+* 4 - Food
+* 5 - Metal
 
 ## HexType
-* 0 - Desert
-* 1 - Forest
-* 2 - Hill
-* 3 - Pasture
-* 4 - Field
-* 5 - Mountain
+* 0 - None
+* 1 - Wood
+* 2 - Clay
+* 3 - Animal
+* 4 - Food
+* 5 - Metal
 
-## DevelopmentCardType
-* 0 - Knight
-* 1 - Road Building
-* 2 - Year of Plenty
-* 3 - Monopoly
+## GrowthCardType
+* 0 - Soldier
+* 1 - Roaming
+* 2 - Wealth
+* 3 - Gatherer
 * 4 - Victory Point
 
 ## PortType
 * 0 - Three-to-one
-* 1 - Lumber
-* 2 - Brick
-* 3 - Wool
-* 4 - Grain
-* 5 - Ore
+* 1 - Wood
+* 2 - Clay
+* 3 - Animal
+* 4 - Food
+* 5 - Metal
 
 ## GameState
-* 0 - A player is placing a setup settlement
+* 0 - A player is placing a setup village
 * 1 - A player is placing a setup road
 * 2 - A player has finished a setup turn
 * 3 - Before the current player has rolled
 * 4 - After the current player has rolled
-* 5 - Building road building roads
+* 5 - Building roaming roads
 * 6 - At least one player must finish discarding resources
-* 7 - The robber must be moved
+* 7 - The thief must be moved
 * 8 - A resource must be stolen
 * 9 - The game is finished
 
 ## ActionType
-* 0 - Build a settlement
+* 0 - Build a village
 * 1 - Build a road
-* 2 - Build a city
+* 2 - Build a town
 * 3 - Roll the dice
 * 4 - End turn
 * 5 - Make a trade offer or trade with bank
-* 6 - Play a development card
+* 6 - Play a growth card
 * 7 - Discard resources
-* 8 - Move the robber
+* 8 - Move the thief
 * 9 - Steal a resource
 
 ***
@@ -114,7 +111,7 @@ Possible values:
       }
     }
   ],
-  "settlements": [
+  "villages": [
     {
       "playerColour": 1,
       "point": {
@@ -123,7 +120,7 @@ Possible values:
       }
     }
   ],
-  "cities": [
+  "towns": [
     {
       "playerColour": 1,
       "point": {
@@ -145,8 +142,8 @@ Possible values:
 ```
 * **hexes** - array of Hex
 * **roads** - array of Road
-* **settlements** - array of Building
-* **cities** - array of Building
+* **villages** - array of Building
+* **towns** - array of Building
 * **ports** - array of Port
 
 ## Building
@@ -168,15 +165,15 @@ Possible values:
 ```json
 {
   "colour": 2,
-  "knightsPlayed": 0,
+  "soldiersPlayed": 0,
   "visibleVictoryPoints": 2,
   "totalResourceCards": 3,
-  "totalDevelopmentCards": 0,
+  "totalGrowthCards": 0,
   "hasLargestArmy": false,
   "hasLongestRoad": false,
   "cardsToDiscard": 0,
-  "remainingSettlements": 3,
-  "remainingCities": 4,
+  "remainingVillages": 3,
+  "remainingTowns": 4,
   "remainingRoads": 13,
   "embargoedPlayerColours": [
     1,
@@ -185,19 +182,21 @@ Possible values:
 }
 ```
 * **colour** - PlayerColour
-* **knightsPlayed** - integer
+* **soldiersPlayed** - integer
 * **visibleVictoryPoints** - integer
-  * How many victory points the player has excluding victory point development cards
+  * How many victory points the player has excluding victory point growth cards
 * **totalResourceCards** - integer
   * How many resource cards the player has
-* **totalDevelopmentCards** - integer
-  * How many development cards the player has
+* **totalGrowthCards** - integer
+  * How many growth cards the player has
 * **hasLargestArmy** - bool
 * **hasLongestRoad** - bool
 * **cardsToDiscard** - integer
   * How many resource cards the player is required to discard
-* **remainingSettlements** - integer
-  * Number of settlements the player has left to use
+* **remainingVillages** - integer
+  * Number of villages the player has left to use
+* **remainingTowns** - integer
+  * Number of towns the player has left to use
 * **remainingRoads** - integer
   * Number of roads the player has left to use
 * **embargoedPlayerColours** - array of PlayerColour
@@ -214,14 +213,14 @@ Possible values:
     "4": 1,
     "5": 0
   },
-  "playableDevelopmentCards": {
+  "playableGrowthCards": {
     "1": 0,
     "2": 0,
     "3": 0,
     "4": 0,
     "5": 1
   },
-  "onHoldDevelopmentCards": {
+  "onHoldGrowthCards": {
     "1": 1,
     "2": 0,
     "3": 0,
@@ -229,15 +228,15 @@ Possible values:
     "5": 0
   },
   "colour": 1,
-  "knightsPlayed": 0,
+  "soldiersPlayed": 0,
   "visibleVictoryPoints": 2,
   "totalResourceCards": 4,
-  "totalDevelopmentCards": 2,
+  "totalGrowthCards": 2,
   "hasLargestArmy": false,
   "hasLongestRoad": false,
   "cardsToDiscard": 0,
-  "remainingSettlements": 3,
-  "remainingCities": 4,
+  "remainingVillages": 3,
+  "remainingTowns": 4,
   "remainingRoads": 13,
   "embargoedPlayerColours": [
     2,
@@ -246,31 +245,33 @@ Possible values:
 }
 ```
 * **colour** - PlayerColour
-* **knightsPlayed** - integer
+* **soldiersPlayed** - integer
 * **visibleVictoryPoints** - integer
-  * How many victory points the player has _excluding_ victory point development cards
+  * How many victory points the player has _excluding_ victory point growth cards
 * **totalResourceCards** - integer
   * How many resource cards the player has
-* **totalDevelopmentCards** - integer
-  * How many development cards the player has
+* **totalGrowthCards** - integer
+  * How many growth cards the player has
 * **hasLargestArmy** - bool
 * **hasLongestRoad** - bool
 * **cardsToDiscard** - integer
   * How many resource cards the player is required to discard
-* **remainingSettlements** - integer
-  * Number of settlements the player has left to use
+* **remainingVillages** - integer
+  * Number of villages the player has left to use
+* **remainingTowns** - integer
+  * Number of towns the player has left to use
 * **remainingRoads** - integer
   * Number of roads the player has left to use
 * **embargoedPlayerColours** - array of PlayerColour
   * Colours of other players that this player has embargoed
 * **victoryPoints** - integer
-  * How many victory points the player has _including_ victory point development cards
+  * How many victory points the player has _including_ victory point growth cards
 * **resourceCards** - dictionary<ResourceType, integer>
   * The number of each type of resource card the player has
-* **playableDevelopmentCards** - dictionary<DevelopmentCardType, integer>
-  * The number of each type of development card the player has that _can_ be played this turn
-* **onHoldDevelopmentCards** - dictionary<DevelopmentCardType, integer>
-  * The number of each type of development card the player has that _cannot_ be played this turn
+* **playableGrowthCards** - dictionary<GrowthCardType, integer>
+  * The number of each type of growth card the player has that _can_ be played this turn
+* **onHoldDevelopmentCards** - dictionary<GrowthCardType, integer>
+  * The number of each type of growth card the player has that _cannot_ be played this turn
 
 ## Game
 ```
@@ -291,14 +292,14 @@ Possible values:
       "4": 0,
       "5": 0
     },
-    "playableDevelopmentCards": {
+    "playableGrowthCards": {
       "1": 0,
       "2": 0,
       "3": 0,
       "4": 0,
       "5": 0
     },
-    "onHoldDevelopmentCards": {
+    "onHoldGrowthCards": {
       "1": 0,
       "2": 0,
       "3": 0,
@@ -306,41 +307,41 @@ Possible values:
       "5": 0
     },
     "colour": 2,
-    "knightsPlayed": 0,
+    "soldiersPlayed": 0,
     "visibleVictoryPoints": 0,
     "totalResourceCards": 0,
-    "totalDevelopmentCards": 0,
+    "totalGrowthCards": 0,
     "hasLargestArmy": false,
     "hasLongestRoad": false,
-    "remainingSettlements": 5,
-    "remainingCities": 4,
+    "remainingVillages": 5,
+    "remainingTowns": 4,
     "remainingRoads": 15,
     "embargoedPlayerColours": []
   },
   "players": [
     {
       "colour": 2,
-      "knightsPlayed": 0,
+      "soldiersPlayed": 0,
       "visibleVictoryPoints": 0,
       "totalResourceCards": 0,
-      "totalDevelopmentCards": 0,
+      "totalGrowthCards": 0,
       "hasLargestArmy": false,
       "hasLongestRoad": false,
-      "remainingSettlements": 5,
-      "remainingCities": 4,
+      "remainingVillages": 5,
+      "remainingTowns": 4,
       "remainingRoads": 15,
       "embargoedPlayerColours": []
     },
     {
       "colour": 1,
-      "knightsPlayed": 0,
+      "soldiersPlayed": 0,
       "visibleVictoryPoints": 0,
       "totalResourceCards": 0,
-      "totalDevelopmentCards": 0,
+      "totalGrowthCards": 0,
       "hasLargestArmy": false,
       "hasLongestRoad": false,
-      "remainingSettlements": 5,
-      "remainingCities": 4,
+      "remainingVillages": 5,
+      "remainingTowns": 4,
       "remainingRoads": 15,
       "embargoedPlayerColours": []
     },
@@ -391,8 +392,8 @@ Possible values:
       },
       ...
     ],
-    "settlements": [],
-    "cities": [],
+    "villages": [],
+    "towns": [],
     "ports": [
       {
         "point": {
@@ -425,7 +426,7 @@ Possible values:
     "4": 19,
     "5": 19
   },
-  "remainingDevelopmentCards": 25,
+  "remainingGrowthCards": 25,
   "tradeOffer": {
     "isActive": false,
     "offer": {},
@@ -442,7 +443,7 @@ Possible values:
   * Used to give an indication of what actions can be performed
 * **actions** - array of ActionType
   * An array of the actions the current player is allowed to perform
-  * Only based on the current GameState. Does not check, for example, that the player _has_ a development card to play even if they are _allowed_ to play one
+  * Only based on the current GameState. Does not check, for example, that the player _has_ a growth card to play even if they are _allowed_ to play one
 * **player** - DetailedPlayer
   * Detailed information for the player the request was sent by
 * **players** - array of Player
@@ -459,8 +460,8 @@ Possible values:
   * Colour of the player with the longest road
 * **remainingResourceCards** - Dictionary<ResourceType, integer>
   * Number of remaining resource cards for players to draw from
-* **remainingDevelopmentCards** - integer
-  * Total number of remaining development cards
+* **remainingGrowthCards** - integer
+  * Total number of remaining growth cards
 * **tradeOffer** - TradeOffer
   * The trade offer, either active or inactive
 
@@ -608,10 +609,10 @@ Possible values:
 
 Returns a [Game](https://github.com/TheAbysmalKraken/NatakAPI/wiki/API-Reference/#game) object.
 
-## Get Available Settlement Locations
+## Get Available Village Locations
 **Route**
 
-`GET {gameId}/available-settlement-locations`
+`GET {gameId}/available-village-locations`
 
 **Success Response**
 
@@ -668,10 +669,10 @@ Returns an array of [Road](https://github.com/TheAbysmalKraken/NatakAPI/wiki/API
 ]
 ```
 
-## Get Available City Locations
+## Get Available Town Locations
 **Route**
 
-`GET {gameId}/available-city-locations`
+`GET {gameId}/available-town-locations`
 
 **Success Response**
 
@@ -691,10 +692,10 @@ Returns an array of [Point](https://github.com/TheAbysmalKraken/NatakAPI/wiki/AP
 ]
 ```
 
-## Build Settlement
+## Build Village
 **Route**
 
-`POST {gameId}/build/settlement`
+`POST {gameId}/build/village`
 
 **Request Body**
 ```json
@@ -736,10 +737,10 @@ Returns an array of [Point](https://github.com/TheAbysmalKraken/NatakAPI/wiki/AP
 
 `204`
 
-## Build City
+## Build Town
 **Route**
 
-`POST {gameId}/build/settlement`
+`POST {gameId}/build/town`
 
 **Request Body**
 ```json
@@ -774,10 +775,10 @@ Returns an array of [Point](https://github.com/TheAbysmalKraken/NatakAPI/wiki/AP
 
 `204`
 
-## Buy Development Card
+## Buy Growth Card
 **Route**
 
-`POST {gameId}/buy/development-card`
+`POST {gameId}/buy/growth-card`
 
 **Success Response**
 
@@ -807,21 +808,21 @@ Returns an array of [Point](https://github.com/TheAbysmalKraken/NatakAPI/wiki/AP
 
 `204`
 
-## Move Robber
+## Move Thief
 **Route**
 
-`POST {gameId}/move-robber`
+`POST {gameId}/move-thief`
 
 **Request Body**
 ```json
 {
-  "moveRobberTo": {
+  "moveThiefTo": {
     "x": 2,
     "y": 3
   }
 }
 ```
-* **moveRobberTo** - Point
+* **moveThiefTo** - Point
 
 **Success Response**
 
@@ -952,19 +953,19 @@ Returns an array of [Point](https://github.com/TheAbysmalKraken/NatakAPI/wiki/AP
 
 `204`
 
-## Play Knight Card
+## Play Soldier Card
 **Route**
 
-`POST {gameId}/play-development-card/knight`
+`POST {gameId}/play-growth-card/soldier`
 
 **Success Response**
 
 `204`
 
-## Play Monopoly Card
+## Play Gatherer Card
 **Route**
 
-`POST {gameId}/play-development-card/monopoly`
+`POST {gameId}/play-growth-card/gatherer`
 
 **Request Body**
 ```json
@@ -978,19 +979,19 @@ Returns an array of [Point](https://github.com/TheAbysmalKraken/NatakAPI/wiki/AP
 
 `204`
 
-## Play Road Building Card
+## Play Roaming Card
 **Route**
 
-`POST {gameId}/play-development-card/road-building`
+`POST {gameId}/play-growth-card/roaming`
 
 **Success Response**
 
 `204`
 
-## Play Year of Plenty Card
+## Play Wealth Card
 **Route**
 
-`POST {gameId}/play-development-card/year-of-plenty`
+`POST {gameId}/play-growth-card/wealth`
 
 **Request Body**
 ```json
