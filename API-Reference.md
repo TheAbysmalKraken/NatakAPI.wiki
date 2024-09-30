@@ -1,7 +1,7 @@
 The Natak API is based on HTTP REST conventions, accepts JSON request bodies and returns JSON response bodies.
 
 # Base URL
-`https://natak-api.azurewebsites.net/api/natak/`
+`https://api-v1.natak.dev/api/natak/`
 
 # Authentication
 Currently none.
