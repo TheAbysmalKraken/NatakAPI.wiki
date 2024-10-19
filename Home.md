@@ -1,5 +1,5 @@
 # Natak API
-An open source, web API alternative to *Settlers of Catan* that handles the majority of the game logic.
+An open source, web API alternative to **Settlers of Catan** that handles the majority of the game logic.
 
 ## Contents
 * [Documentation](https://github.com/TheAbysmalKraken/NatakAPI/wiki/Documentation)
