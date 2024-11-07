@@ -6,6 +6,13 @@ The Natak API is based on HTTP REST conventions, accepts JSON request bodies and
 # Authentication
 Currently none.
 
+# Rate Limiting
+All rate limits are per-client.
+* **Default** - 20 requests per 5 seconds
+  * Sliding window policy
+* [Create Game]() - 10 requests per hour
+  * Token bucket policy
+  * Regenerates 1 token per hour
 
 # Errors
 ```json
