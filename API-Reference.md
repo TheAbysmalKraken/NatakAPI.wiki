@@ -6,6 +6,7 @@ The Natak API is based on HTTP REST conventions, accepts JSON request bodies and
 # Authentication
 Currently none.
 
+
 # Errors
 ```json
 {
