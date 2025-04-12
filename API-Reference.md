@@ -90,6 +90,7 @@ All rate limits are per-client.
 * 7 - Discard resources
 * 8 - Move the thief
 * 9 - Steal a resource
+* 10 - Buy a growth card
 
 ***
 # Objects
